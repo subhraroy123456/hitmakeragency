@@ -1,0 +1,1022 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Digital Cube</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+  </head>
+  <body>
+    <div id="cube-wrapper">
+      <div class="scene">
+        <div class="cube">
+          <div class="face front"></div>
+          <div class="face back"></div>
+          <div class="face right"></div>
+          <div class="face left"></div>
+          <div class="face top"></div>
+          <div class="face bottom"></div>
+        </div>
+      </div>
+    </div>
+    <header class="header-sm">
+      <div class="container-fluid">
+        <nav>
+        <div class="header-top">
+            <div class="logo"><a href=""><img src="images/logo.png" alt=""></a></div>
+            <!-- <div class="bars">
+              <iconify-icon icon="prime:bars"></iconify-icon>
+            </div> -->
+            <div class="menu-btn" id="menuBtn">
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div class="nav-wrapper">
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#service">Services</a></li>
+              <li><a href="#project">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+      </nav>
+      </div>
+    
+  </header>
+
+    <header class="header-lg">
+      <nav>
+        <div class="container container-flex">
+          <div class="logo"><a href=""><img src="images/logo.png" alt=""></a></div>
+          <div class="nav-right">
+            <div class="nav-container">
+              <div class="nav-active-bg"></div>
+                <div class="menu">
+                  
+                    <ul class="list-unstyled p-0 m-0">
+                      <li><a href="#hero" class="nav-link">Home</a></li>
+                      <li><a href="#about" class="nav-link">About</a></li>
+                      <li><a href="#service" class="nav-link">Services</a></li>
+                      <li><a href="#project" class="nav-link">Projects</a></li>
+                      <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    <div class="times"><iconify-icon icon="stash:times"></iconify-icon></div>
+                </div>
+            </div>
+            <div class="bars"><iconify-icon icon="prime:bars"></iconify-icon></div>
+            <a href="" class="get-started-btn">get started</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="main">
+      <!-- <nav></nav> -->
+      <div class="hero section" id="hero">
+        <video src="images/video2.mp4" autoplay muted loop></video>
+        <!-- <div class="tickerBox" id="tickerBox2">
+          <div class="tickerLane" id="tickerLane2">
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> Laser Printing
+            </div>
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> Videography
+            </div>
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> Photography
+            </div>
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> Website
+            </div>
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> SEO
+            </div>
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> Consultation
+            </div>
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> Screen Printing
+            </div>
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> UI/UX Design
+            </div>
+            <div class="tickerUnit">
+              <span class="tickerSymbol">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); color: var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51)); flex-shrink: 0;">
+                  <g color="var(--token-4c2d4390-2a5c-44d9-8c88-e13922773f89, rgb(156, 255, 51))" weight="fill">
+                    <path d="M240,128a15.79,15.79,0,0,1-10.5,15l-63.44,23.07L143,229.5a16,16,0,0,1-30,0L89.94,166.06,26.5,143a16,16,0,0,1,0-30L89.94,89.94,113,26.5a16,16,0,0,1,30,0l23.07,63.44L229.5,113A15.79,15.79,0,0,1,240,128Z"></path>
+                  </g>
+                </svg>
+              </span> Business Basics
+            </div>
+          </div>
+        </div> -->
+        <div class="hero-content">
+          <h1>“Are you ready to level up?</h1>
+          <!-- <div class="hero-content-flex">
+            <h3>We build brands from</h3>
+            <small>scratch</small>
+          </div> -->
+          <div class="hero-btn">
+            <!-- <a href="" class="btnn">
+              <span>learn more</span>
+              <iconify-icon icon="system-uicons:arrow-right"></iconify-icon>
+            </a> -->
+            <div class="container_mouse">
+                <span class="mouse-btn">
+                    <span class="mouse-scroll"></span>
+                </span>
+                <!-- <span>Scroll Down</span> -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="recent-work-heading-sec">
+        <h2 class="recent-work-txt">recent work</h2>
+      </section>
+      <div class="cube-section">
+        <div class="scene2" id="scene2">
+          <div class="cube2" id="cube2" style="--duration:20s">
+            <div class="face2 front2">
+              <img src="images/cube-img1.jpg" class="img-fluid"/>
+            </div>
+            <div class="face2 back2">
+              <img src="images/cube-img2.jpg" class="img-fluid" />
+            </div>
+            <div class="face2 right2">
+              <img src="images/cube-img3.jpg" class="img-fluid" />
+            </div>
+            <div class="face2 left2">
+              <img src="images/cube-img4.jpg" class="img-fluid" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <section class="cube-section4">
+    <div class="container">
+      <div class="cube-container4">
+      <div class="cube4" id="cube4">
+        
+        <div class="face4 front4">
+         
+         <div class="face-inner4">
+           <div class="face-img4">
+            
+             <video src="images/video-rotatee1.mp4" autoplay loop muted></video>
+          </div>
+          <div class="face-info4">
+            <h4>VIDEO PRODUCTION</h4>
+            <p>From concept to completion, we create dynamic videos that capture attention and drive results.</p>
+          </div>
+         </div>
+        </div>
+
+        <!-- Bottom Face (02) -->
+        <div class="face4 bottom4">
+           <div class="face-inner4">
+           <div class="face-img4">
+             <video src="images/video-rotate2.mp4" autoplay loop muted></video>
+          </div>
+          <div class="face-info4">
+            <h4>VIDEO PRODUCTION</h4>
+            <p>From concept to completion, we create dynamic videos that capture attention and drive results.</p>
+          </div>
+         </div>
+        </div>
+
+        <!-- Back Face (03) -->
+        <div class="face4 back4">
+           <div class="face-inner4">
+           <div class="face-img4">
+             <video src="images/video-rotate3.mp4" autoplay loop muted></video>
+          </div>
+          <div class="face-info4">
+            <h4>VIDEO PRODUCTION</h4>
+            <p>From concept to completion, we create dynamic videos that capture attention and drive results.</p>
+          </div>
+         </div>
+        </div>
+
+        <!-- Top Face (04) -->
+        <div class="face4 top4">
+          <div class="face-inner4">
+           <div class="face-img4">
+            <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" class="img-fluid">
+          </div>
+          <div class="face-info4">
+            <h4>VIDEO PRODUCTION</h4>
+            <p>From concept to completion, we create dynamic videos that capture attention and drive results.</p>
+          </div>
+         </div>
+        </div>
+
+        <!-- Empty sides -->
+        <div class="face4 left4"></div>
+        <div class="face4 right4"></div>
+      </div>
+    </div>
+    </div>
+      </section>
+      <section class="cube-section-mobile">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="swiper swiper-cube-slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="cube-sm-video">
+                      <video src="images/video-rotatee1.mp4" autoplay muted loop></video>
+                    </div>
+                    <div class="cube-sm-info">
+                      <h4>VIDEO PRODUCTION</h4>
+                      <p>From concept to completion, we create dynamic videos that capture attention and drive results.</p>
+                    </div>
+                  </div>
+
+                   <div class="swiper-slide">
+                    <div class="cube-sm-video">
+                      <video src="images/video-rotate2.mp4" autoplay muted loop></video>
+                    </div>
+                    <div class="cube-sm-info">
+                      <h4>VIDEO PRODUCTION</h4>
+                      <p>From concept to completion, we create dynamic videos that capture attention and drive results.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- <section id="cube-section3">
+        <div class="cube-container3">
+          <div class="cube3">
+            <div class="face3 front3">Front</div>
+            <div class="face3 back3">Back</div>
+            <div class="face3 top3">Top</div>
+            <div class="face3 bottom3">Bottom</div>
+          </div>
+        </div>
+      </section> -->
+      <!-- <section class="recent-work-sec-main"></section> -->
+      <section class="key-metrics">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-12 col-md-4">
+              <div class="heading">
+                <h3>KEY <br> METRICS </h3>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="key-metrics-content">
+                <div class="num"><span>400</span> +</div>
+                <h4>Successful Projects</h4>
+                <p>Demonstrates our extensive experience and consistent delivery of high-quality work.</p>
+              </div>
+            </div>
+          </div>
+          <div class="key-metrics-second-row">
+            <div class="row">
+              <div class="col-12 col-md-4">
+                <div class="key-metrics-content">
+                  <div class="num"><span>15</span>+</div>
+                  <h4>Years of Experience</h4>
+                  <p>Showcases our longevity and expertise in the industry.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-4">
+                <div class="key-metrics-content">
+                  <div class="num"><span>250</span>+</div>
+                  <h4>Satisfied Clients</h4>
+                  <p>Highlights our broad client base and the strong relationships we’ve built.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-4">
+                <div class="key-metrics-content">
+                  <div class="num"><span>98</span>%</div>
+                  <h4>Client Satisfaction Rate</h4>
+                  <p>Indicates our high level of client satisfaction and commitment to excellence.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="key-metrics-second-row">
+            <div class="row">
+              <div class="col-12 col-md-4"></div>
+              <div class="col-12 col-md-4">
+                <div class="key-metrics-content">
+                  <div class="num"><span>15</span>+</div>
+                  <h4>Skilled Professionals</h4>
+                  <p>Emphasizes the strength and diversity of our expert team.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-4">
+                <div class="key-metrics-content">
+                  <div class="num"><span>32</span>%</div>
+                  <h4>Average Increase in Sales</h4>
+                  <p>Demonstrates the tangible results our e-commerce solutions have achieved for clients.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sectionnn section2 meet-the-team-section" id="about">
+        <h2 class="section-text">MEET*THE*TEAM</h2>
+      </section>
+      <section class="section section3 meet-the-tem-section-main" id="about">
+        <div class="container meet-container">
+          <div class="row gx-5 gy-3">
+            <!-- Card 1 -->
+            <div class="col-12 col-lg-4 col-md-6">
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <img src="images/team1.jpg" alt="Card 1">
+                    <div class="front-content">
+                      <h5 class="mb-0">Paul Langdon</h5>
+                      <small>PRESIDENT</small>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="icon">
+                      <iconify-icon icon="heroicons:arrow-right"></iconify-icon>
+                    </div>
+                    <a href="">Visit My <br> X (Twitter) </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-12 col-lg-4 col-md-6">
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <img src="images/team2.jpg" alt="Card 1">
+                    <div class="front-content">
+                      <h5 class="mb-0">Paul Langdon</h5>
+                      <small>PRESIDENT</small>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="icon">
+                      <iconify-icon icon="heroicons:arrow-right"></iconify-icon>
+                    </div>
+                    <a href="">Visit My <br> X (Twitter) </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 col-md-6">
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <img src="images/team3.jpg" alt="Card 1">
+                    <div class="front-content">
+                      <h5 class="mb-0">Paul Langdon</h5>
+                      <small>PRESIDENT</small>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="icon">
+                      <iconify-icon icon="heroicons:arrow-right"></iconify-icon>
+                    </div>
+                    <a href="">Visit My <br> X (Twitter) </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 col-md-6">
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <img src="images/team4.jpg" alt="Card 1">
+                    <div class="front-content">
+                      <h5 class="mb-0">Paul Langdon</h5>
+                      <small>PRESIDENT</small>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="icon">
+                      <iconify-icon icon="heroicons:arrow-right"></iconify-icon>
+                    </div>
+                    <a href="">Visit My <br> X (Twitter) </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 col-md-6">
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <img src="images/team5.jpg" alt="Card 1">
+                    <div class="front-content">
+                      <h5 class="mb-0">Paul Langdon</h5>
+                      <small>PRESIDENT</small>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="icon">
+                      <iconify-icon icon="heroicons:arrow-right"></iconify-icon>
+                    </div>
+                    <a href="">Visit My <br> X (Twitter) </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 col-md-6">
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <img src="images/team6.jpg" alt="Card 1">
+                    <div class="front-content">
+                      <h5 class="mb-0">Paul Langdon</h5>
+                      <small>PRESIDENT</small>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="icon">
+                      <iconify-icon icon="heroicons:arrow-right"></iconify-icon>
+                    </div>
+                    <a href="">Visit My <br> X (Twitter) </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="join-team-btn">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="meet-team-btn">
+                <h6>Want to Join Our Team?</h6>
+                <a href="" class="btnn">
+                  <span>join now </span>
+                  <iconify-icon icon="system-uicons:arrow-right"></iconify-icon>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sectionn section4 customer-thought-heading-sec" id="section4">
+        <h2 class="section-text">CUSTOMER*THOUGHTS</h2>
+      </section>
+      <section class="sectionn section5 customer-thought-main-sec" id="section5">
+        <div class="container-fluid">
+          <div class="testi-swiper-btns">
+            <div class="swiper-button-next testi-swiper-btn"></div>
+            <div class="swiper-button-prev testi-swiper-btn"></div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <div class="swiper swiper-testimonials">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="testi-content">
+                      <div class="testi-img">
+                        <img src="images/client-img.jpg" alt="">
+                      </div>
+                      <div class="testi-info">
+                        <h4>Sarah Thompson</h4>
+                        <small>Marketing Director, Bright Ideas Inc.</small>
+                        <p>"Working with DesignCube was a game-changer for our brand. Their innovative design solutions and attention to detail helped us create a stunning website that truly represents our values. We’ve seen a significant boost in user engagement and conversions since the redesign."</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="testi-content">
+                      <div class="testi-img">
+                        <img src="images/client-img.jpg" alt="">
+                      </div>
+                      <div class="testi-info">
+                        <h4>Sarah Thompson</h4>
+                        <small>Marketing Director, Bright Ideas Inc.</small>
+                        <p>"Working with DesignCube was a game-changer for our brand. Their innovative design solutions and attention to detail helped us create a stunning website that truly represents our values. We’ve seen a significant boost in user engagement and conversions since the redesign."</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section section6 services-sec" id="service">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-12 col-md-5">
+              <div class="heading">
+                <h2>SERVICES</h2>
+              </div>
+            </div>
+            <div class="col-12 col-md-7">
+              <div class="service-right">
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>01</h3>
+                    <h5>Graphic Design</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>Visual elements and strategic thinking, We craft designs that resonate with your audience and elevate your brand presence.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>02</h3>
+                    <h5>Full Stack Website Development</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>Strengthen your web presence and user reach. From building smart interfaces to managing smooth back-end systems.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>03</h3>
+                    <h5>UI/UX Development</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>High-quality, intuitive, and user-focused design solutions for all your needs. With modern tools and detail-driven visuals that bring your interfaces to life with clarity and impact.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>04</h3>
+                    <h5>Google/Meta Ad Creation</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>Precision and strategy for all your ad campaign needs. Using data-driven insights and smart targeting, we create sharp, impactful ads ideal for reach, conversions, or brand awareness.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>05</h3>
+                    <h5>Ad Campaign Management</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>We run data-backed, goal-driven, and optimized ad campaigns tailored to your brand’s unique needs. We specialize in crafting strategies that not only attract attention but also boost performance and ROI.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>06</h3>
+                    <h5>SEO / Website Optimization</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>Our SEO services focus on increasing your visibility and attracting high-quality organic traffic. Using proven techniques and the latest practices, we improve your site’s performance and search engine rankings.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>07</h3>
+                    <h5>Consultation</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>Expert guidance and tailored strategies to propel your business forward. We analyze market trends, assess your current strategies, and provide actionable insights to optimize your marketing efforts.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>08</h3>
+                    <h5>Branding</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>Our branding services focus on crafting a distinctive identity for your business that resonates with your audience. We delve deep into understanding your values, vision, and mission to create a cohesive brand strategy.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>09</h3>
+                    <h5>Photography: Lifestyle/Product</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>Capture the essence of your moments with creativity and precision. Whether it's professional portraits, event coverage, product shoots, or breathtaking landscapes, our skilled photographers bring expertise and artistry to every project.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>10</h3>
+                    <h5>Business Development</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>Our business development services build strategies that tell your brand’s story. Whether it’s partnerships, market expansion, or growth planning, our team uses insight and innovation to drive impactful results.</p>
+                  </div>
+                </div>
+                <div class="srv-right-el">
+                  <div class="srv-left">
+                    <h3>11</h3>
+                    <h5>Sourcing / Product Development</h5>
+                  </div>
+                  <div class="srv-right">
+                    <p>A versatile and strategic approach to bringing your product ideas to life. Using quality materials and refined processes, we develop durable, market-ready products across apparel, merchandise, packaging, and more.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="section7 projects-sec" id="project">
+        <div class="text-changer section">
+          <div>
+            <h2>OUR*PROJECTS</h2>
+          </div>
+          <div>
+            <h3>want to view all of <br> our projects </h3>
+            <a href="" class="btnn">
+              <span>view projects</span>
+              <iconify-icon icon="system-uicons:arrow-right"></iconify-icon>
+            </a>
+          </div>
+        </div>
+        <div class="project-wrapp">
+          <div class="marquee-wrapper">
+    <div class="project-marquee marquee1">
+      <div class="cardd"><a href="single-project.html"><img src="images/project1.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project2.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project3.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project4.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project5.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project6.jpg" alt="" class="img-fluid"></a></div>
+    </div>
+  </div>
+
+
+  <div class="marquee-wrapper">
+    <div class="project-marquee marquee2">
+      <div class="cardd"><a href="single-project.html"><img src="images/project1.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project2.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project3.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project4.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project5.jpg" alt="" class="img-fluid"></a></div>
+      <div class="cardd"><a href="single-project.html"><img src="images/project6.jpg" alt="" class="img-fluid"></a></div>
+    </div>
+  </div>
+          <!-- <div class="project-wrap-inner">
+            <div class="swiper swiper-projectt1">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project1.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project2.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project3.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project4.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project5.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project6.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project4.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project5.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project6.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper swiper-projectt2">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project1.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project2.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project3.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project4.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project5.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project6.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project4.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project5.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="project-box">
+                    <a href="single-project.html">
+                      <img src="images/project6.jpg" alt="" class="img-fluid">
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div> -->
+        </div>
+        <!-- <div class="extra-paragraph"><p>
+            This paragraph slowly becomes visible while the texts above are changing. 
+            It stays visible even after the last text appears.
+          </p></div> -->
+      </div>
+      <section class="schedule-section section" id="contact">
+        <div class="container-fluid">
+          <div class="row gy-4">
+            <div class="col-12 col-md-6">
+              <div class="video-container">
+                <video src="images/video.mp4" autoplay muted loop></video>
+              </div>
+              <div class="video-heading">
+                <h4>Schedule a free consultation with us to discuss your next project.</h4>
+              </div>
+              <div class="video-info">
+                <div class="icon">
+                  <iconify-icon icon="mdi:clock-outline"></iconify-icon>
+                </div>
+                <div class="info">
+                  <h6>Monday - Friday 9:00 am - 5:00 pm</h6>
+                </div>
+              </div>
+              <div class="video-info">
+                <div class="icon">
+                  <iconify-icon icon="mdi:envelope-outline"></iconify-icon>
+                </div>
+                <div class="info">
+                  <h6>
+                    <a href="mailto:zach@morethan.la">zach@morethan.la</a> | <a href="mailto:Paul@MoreThan.LA">Paul@MoreThan.LA</a>
+                  </h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 text-center">
+              <div class="calender-img">
+                <img src="images/cal-img.png" alt="" class="img-fluid">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="footer-spacer"></div>
+    <footer class="ftr">
+      <div class="container-fluid">
+        <div class="ftr-top">
+          <div class="row g-5">
+            <div class="col-12 col-lg-6 col-md-6">
+              <div class="ftr-content">
+                <h4>CONTACT US</h4>
+                <div class="ftr-info">
+                  <p>11459 Saticoy Street <br> North Hollywood, CA 91605 </p>
+                  <p>
+                    <a href="mailto:Paul@MoreThan.LA">Paul@MoreThan.LA</a>
+                  </p>
+                  <p>
+                    <a href="mailto:ZACH@MORETHAN.LA">ZACH@MORETHAN.LA</a>
+                  </p>
+                  <form action="">
+                    <input type="email" placeholder="name@email.com">
+                    <input type="submit" value="subscribe">
+                  </form>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-3 col-md-6">
+              <div class="ftr-content">
+                <h4>menu</h4>
+                <ul class="list-unstyled p-0 m-0">
+                  <li>
+                    <a href="">home</a>
+                  </li>
+                  <li>
+                    <a href="">about</a>
+                  </li>
+                  <li>
+                    <a href="">services</a>
+                  </li>
+                  <li>
+                    <a href="">projects</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-12 col-lg-3 col-md-6">
+              <div class="ftr-content">
+                <h4>social media</h4>
+                <ul class="list-unstyled p-0 m-0">
+                  <li>
+                    <a href="">facebook</a>
+                  </li>
+                  <li>
+                    <a href="">instagram</a>
+                  </li>
+                  <li>
+                    <a href="">linkedin</a>
+                  </li>
+                  <li>
+                    <a href="">youtube</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ftr-mid">
+          <p>
+            <a href="">More Than, LLC. All rights reserved</a>
+          </p>
+        </div>
+        <div class="ftr-btm ftr-btm-main">
+          <div class="marquee" id="marquee">
+            <div class="marquee-track" id="marqueeTrack">
+              <div class="item">
+                <span class="icon">*</span> LLCHITMAKERS
+              </div>
+              <div class="item">
+                <span class="icon">*</span> LLCHITMAKERS
+              </div>
+              <div class="item">
+                <span class="icon">*</span> LLCHITMAKERS
+              </div>
+              <div class="item">
+                <span class="icon">*</span> LLCHITMAKERS
+              </div>
+              <div class="item">
+                <span class="icon">*</span> LLCHITMAKERS
+              </div>
+              <div class="item">
+                <span class="icon">*</span> LLCHITMAKERS
+              </div>
+              <div class="item">
+                <span class="icon">*</span> LLCHITMAKERS
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ModifiersPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+    <script src="edit-js/waypoints.js"></script>
+    <script src="edit-js/counterup.js"></script>
+    <script src="edit-js/edit.js"></script>
+    <script>
+      const lane2 = document.getElementById("tickerLane2");
+      const blocks2 = lane2.children;
+      // Duplicate items enough times
+      const totalW2 = lane2.scrollWidth;
+      let cloneTimes2 = Math.ceil(window.innerWidth / totalW2) + 2;
+      for (let i = 0; i < cloneTimes2; i++) {
+        [...blocks2].forEach(el => lane2.appendChild(el.cloneNode(true)));
+      }
+      let travel2 = lane2.scrollWidth / 2; // one full cycle distance
+      gsap.to(lane2, {
+        x: `-=${travel2}`,
+        duration: 600, // adjust for speed
+        ease: "none",
+        repeat: -1,
+        modifiers: {
+          x: gsap.utils.unitize(x => parseFloat(x) % travel2)
+        }
+      });
+    </script>
+  </body>
+</html>
